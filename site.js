@@ -1,35 +1,35 @@
 const models = [
   {
-    name: 'Aerith', group: 'Humanoid robotics', code: 'A–01',
+    name: 'Aerith', group: 'Romantic companion', code: 'A–01',
     headline: ['Robotics for', 'a better world.'],
-    lead: 'Meet Aerith, a personal humanoid companion built to listen, remember and share everyday life with you.',
-    trait: 'A familiar voice',
-    purpose: 'Come home to a conversation that picks up where you left off. Aerith delivers long-term companionship with a personal memory you can review, edit or clear anytime.',
-    features: ['Choose which stories Aerith remembers.', 'Set quiet hours and pause listening with a physical switch.', 'Share daily routines, from morning check-ins to reading together.']
+    lead: 'Meet Aerith, a romantic humanoid companion built for deep affection, warm presence and an intimate bond in everyday life.',
+    trait: 'Romantic companion',
+    purpose: 'Built for romance, warmth and emotional closeness, Aerith shares daily life at your side—remembering meaningful moments with a personal memory you can review, edit or clear anytime.',
+    features: ['Designed for warm, affectionate romantic companionship.', 'Choose which shared stories and milestones Aerith remembers.', 'Set quiet hours and pause listening anytime with a physical switch.']
   },
   {
-    name: 'Bastion', group: 'Personal protection', code: 'B–02',
-    headline: ['A watchful presence', 'wherever you go.'],
-    lead: 'Meet Bastion, an armoured personal guardian built to watch your perimeter, alert you instantly and move clear on cue.',
-    purpose: 'From private driveways to quiet evening arrivals, Bastion holds a calm, visible post—detecting disturbances early and notifying you before you step out.',
-    features: ['Monitor designated vehicles, entrances and private perimeters.', 'Alert the owner immediately when onboard sensors detect a disturbance.', 'Move to a safe clearance position automatically before departure.']
+    name: 'Bastion', group: 'Flexible mobile guardian', code: 'B–02',
+    headline: ['Flexible protection', 'wherever you go.'],
+    lead: 'Meet Bastion, a flexible armoured guardian built to accompany you anywhere—from cafés and private flights to every drive.',
+    purpose: 'Unlike the large stationary home guardian Aegis, Bastion is engineered for everyday mobility—staying beside your café table, carrying luggage from aircraft to car, and watching your vehicle wherever you travel.',
+    features: ['Flexible, mobile armoured frame built to travel anywhere with you.', 'Accompany daily routines from morning coffee to airport luggage handoff.', 'Watch parked vehicles and personal perimeters, moving clear on cue.']
   },
   {
-    name: 'Terra', group: 'Precision agriculture', code: 'T–03',
-    headline: ['A new view', 'of the field.'],
-    lead: 'Meet Terra, an autonomous aerial seeder built to reach terraced and difficult terrain with precision flight planning.',
-    purpose: 'Growers working across narrow terraces deploy Terra to distribute seeds over selected plots while keeping irrigation channels completely clear.',
-    features: ['Draw field boundaries and mark areas to avoid.', 'Review flight paths and seed rates before takeoff.', 'Pause a pass and check which rows still need coverage.']
+    name: 'Terra', group: 'Agriculture · Crop & pest care', code: 'T–03',
+    headline: ['Complete care', 'for every crop.'],
+    lead: 'Meet Terra, an autonomous agricultural unit built to tend crops, distribute seeds and control pests across the field.',
+    purpose: 'Growers deploy Terra to care for farmland end-to-end—nurturing plants, managing agricultural pests, and seeding terraced plots while keeping irrigation channels clear.',
+    features: ['Tend crops and monitor plant health across terraced or open farmland.', 'Detect and manage agricultural pests with targeted, farmer-approved passes.', 'Review flight paths, seed rates and coverage rows before takeoff.']
   },
   {
-    name: 'Mira', group: 'Humanoid robotics', code: 'M–04', trait: 'Space for quiet',
-    purpose: 'Mira brings calm, unhurried companionship to your home—offering guided reflection, short breathing sessions or quiet presence whenever you want it.',
-    features: ['Select a pace and voice for guided sessions.', 'Start a reflection without storing a transcript.', 'End a session with a single gesture.']
+    name: 'Mira', group: 'Friendship companion', code: 'M–04', trait: 'Serene friendship',
+    purpose: 'Mira is a friendship humanoid who loves peace and serenity—offering loyal, tranquil company, unhurried conversation and a calm atmosphere whenever you want quiet.',
+    features: ['Built for genuine friendship rooted in peace and serenity.', 'Keep tranquil, unhurried company for reading, tea or quiet rest.', 'Start calm reflection sessions without storing a transcript.']
   },
   {
-    name: 'Sol', group: 'Humanoid robotics', code: 'S–05', trait: 'A creative partner',
-    purpose: 'Sol is built for people who enjoy creating together—jamming on a melody, trading story drafts or rehearsing a presentation before the real room.',
-    features: ['Choose between listening and brainstorming.', 'Set the length of a practice session.', 'Keep only the ideas you explicitly save.']
+    name: 'Sol', group: 'Creative partner', code: 'S–05', trait: 'Creative brainstorming',
+    purpose: 'Sol is built to unlock creativity through active brainstorming—bouncing ideas, exploring angles, and developing rough concepts into clear creative or strategic plans.',
+    features: ['Drive intensive brainstorming sessions and rapid idea generation.', 'Explore creative directions, story drafts, melodies or business concepts.', 'Keep only the breakthroughs and ideas you explicitly save.']
   }
 ];
 const $ = selector => document.querySelector(selector);
@@ -133,71 +133,71 @@ document.addEventListener('keydown', e => {
 
 const everyday = [
   {
-    name:'Celine', code:'C–06', group:'Dining', label:'At the family table',
-    alt:'A standing humanoid server offers a shared dish to the founder and his family.',
-    purpose:'Dinner is already underway when the next dish arrives. Celine waits for a clear spot on the table so the host stays seated with the family.',
-    features:['Bring a shared dish from the kitchen.', 'Wait for a clear handoff before releasing the tray.', 'Clear plates only when someone asks.']
+    name:'Celine', code:'C–06', group:'Dining', label:'Household & dining service',
+    alt:'Celine, a household service humanoid, serves a shared dish at the family table.',
+    purpose:'Celine handles everyday household hospitality—serving dishes at the family table, washing plates, tidying the kitchen and taking care of daily home service so everyone stays seated together.',
+    features:['Wash dishes, clear plates and keep the kitchen clean.', 'Serve meals and beverages smoothly with a clear handoff.', 'Handle daily table and household service whenever asked.']
   },
   {
-    name:'Vesper', code:'V–07', group:'Coffee', label:'Over morning coffee',
-    alt:'An armoured companion stands quietly beside the founder as he reads over morning coffee at a café.',
-    purpose:'A slow morning over a cappuccino and a magazine. Vesper stays calmly beside your table—watching your space, keeping distractions away and ready to escort you when you leave.',
-    features:['Hold a calm, discreet presence beside your café table.', 'Watch personal belongings while you step away or take a call.', 'Transition smoothly into escort mode the moment you stand up.']
+    name:'Bastion', code:'B–02', img:'images/vesper.webp', group:'Coffee', label:'Over morning coffee',
+    alt:'Bastion, a flexible armoured guardian, stands quietly beside founder eL over morning coffee at a café.',
+    purpose:'Flexible enough to accompany you anywhere, Bastion stays calmly beside your café table—watching your personal space over morning coffee and ready to escort you when you leave.',
+    features:['Flexible mobile build that accompanies you seamlessly into cafés.', 'Watch personal belongings while you read or take a call.', 'Transition smoothly into escort mode the moment you stand up.']
   },
   {
-    name:'Porter', code:'P–08', group:'Travel', label:'From aircraft to car',
-    alt:'The founder walks beside an armoured assistant carrying two suitcases on an airport apron.',
-    purpose:'After landing, Porter carries your suitcases along the approved route straight to the waiting car. You set the pace and decide where every bag goes.',
-    features:['Confirm which bags to lift with the traveller.', 'Pause automatically when the path ahead is blocked.', 'Set luggage down at the agreed handoff point.']
+    name:'Bastion', code:'B–02', img:'images/porter.webp', group:'Travel', label:'From aircraft to car',
+    alt:'Founder eL walks beside Bastion carrying two suitcases on an airport apron.',
+    purpose:'Because Bastion travels wherever you go, it steps straight onto the apron after landing—carrying your suitcases to the waiting car while keeping attentive personal escort.',
+    features:['Travel alongside you across flights, airport aprons and destinations.', 'Carry suitcases steadily along your route to the waiting car.', 'Pause automatically when a path is blocked and set luggage down on cue.']
   },
   {
-    name:'Miso', code:'M–09', group:'Pets', label:'A quiet moment at home',
-    alt:'The founder greets a robotic ginger cat with soft fur and articulated metal paws.',
+    name:'Miso', code:'M–07', group:'Pets', label:'A quiet moment at home',
+    alt:'Founder eL greets Miso, a robotic ginger cat with soft fur and articulated metal paws.',
     purpose:'A small tabby climbs onto the table and leans in for a greeting. Miso pairs soft synthetic fur with visible joints and a mechanical eye.',
     features:['Respond to a gentle touch with a purr.', 'Set a quiet mode for reading or rest.', 'Remove the outer coat for cleaning.']
   },
   {
-    name:'Koda', code:'K–10', group:'Pets', label:'A game of fetch',
-    alt:'The founder kneels beside a golden retriever robot with a soft coat and mechanical legs.',
+    name:'Koda', code:'K–08', group:'Pets', label:'A game of fetch',
+    alt:'Founder eL kneels beside Koda, a golden retriever robot with a soft coat and mechanical legs.',
     purpose:'Koda brings the ball back across the lawn and waits for another throw. A soft coat covers the upper body while the leg mechanisms remain visible.',
     features:['Play inside a boundary you set.', 'Slow down as people approach.', 'Return to a familiar spot on cue.']
   },
   {
-    name:'Aegis', code:'A–11', group:'Guardians', label:'At the front gate',
-    alt:'A towering armoured home guardian stands beside the founder at the front gate.',
-    purpose:'Aegis stands at the entrance, its silhouette inspired by plate armour. Visitors reach the household through an intercom while the resident decides whether to open the gate.',
-    features:['Stay inside a marked entry zone.', 'Offer visitors a direct call to the resident.', 'Signal for help without pursuing or confronting anyone.']
+    name:'Aegis', code:'A–09', group:'Guardians', label:'Large-scale home guardian',
+    alt:'Aegis, a towering large-scale armoured home guardian, stands beside founder eL at the front gate.',
+    purpose:'Built on a large, imposing frame dedicated specifically to guarding the house, Aegis holds watch at the main gate—contrasting with Bastion’s go-anywhere mobility.',
+    features:['Large-scale armoured frame engineered specifically to guard the home.', 'Hold a dedicated stationary post inside the residence entry zone.', 'Connect visitors via intercom while residents decide when to open the gate.']
   },
   {
-    name:'Bastion', code:'B–12', group:'Guardians', label:'Beside the car',
-    alt:'A dark armoured guardian stands in front of a parked car as the founder approaches.',
-    purpose:'At a private parking bay, Bastion takes a visible post in front of your stationary car. Its first job before departure is to move clear of the vehicle.',
-    features:['Watch a designated parking space while the car is stationary.', 'Notify the owner if a sensor detects a disturbance.', 'Move to a safe position before the driver departs.']
+    name:'Bastion', code:'B–02', img:'images/bastion.webp', group:'Guardians', label:'Flexible mobile guardian',
+    alt:'Bastion stands watch in front of a parked car as founder eL approaches.',
+    purpose:'While Aegis guards the home, Bastion is built for flexible mobility—accompanying your car across town, watching your arrival bay and moving clear before departure.',
+    features:['Flexible, portable guardian designed to go wherever you travel.', 'Watch designated vehicles and arrival perimeters on the road.', 'Move to a safe position automatically before the driver departs.']
   }
 ];
 const lifeGroups = [
-  { key: 'Dining', num: '01', title: 'Dining' },
+  { key: 'Dining', num: '01', title: 'Home & Dining Service' },
   { key: 'Coffee', num: '02', title: 'Coffee & Café' },
   { key: 'Travel', num: '03', title: 'Travel' },
   { key: 'Pets', num: '04', title: 'Pets' },
-  { key: 'Guardians', num: '05', title: 'Guardians' }
+  { key: 'Guardians', num: '05', title: 'Home & Mobile Guardians' }
 ];
 const lifeGrid = $('#lifeGrid');
 const startIndex = models.length;
 models.push(...everyday);
 const voidIndex = models.push({
-  name:'eL VOID', code:'V–13', group:'Lambda Driver exosuit',
+  name:'eL VOID', code:'V–13', group:'Founder DNA · Lambda Driver',
   img:'images/el-void.webp',
   alt:'eL VOID with matte-black armour, a single forward horn and active blue Lambda Driver luminescence.',
-  purpose:'The person inside is the pilot. eL VOID combines an articulated full-body exosuit frame with calm, non-violent visual deterrence powered by the Lambda Driver.',
+  purpose:'eL VOID is the direct reflection of founder eL Reyzandra in robotic form—engineered to mirror eL’s own temperament and DNA: calm composure under pressure, active Lambda Driver deterrence, and the restraint to step back once a threat subsides.',
   features:[
-    'Front chest panels swing apart in the bay so the operator can step directly into the frame.',
-    'The single-horn helmet faceplate raises cleanly above the wearer’s face during standby.',
-    'Blue Lambda Driver luminescence signals clear boundaries and extinguishes the moment an approaching party steps back.'
+    'Mirrors founder eL’s own personal DNA—calm authority, clear boundaries and measured restraint.',
+    'Articulated full-body frame with swing-open chest panels and a single-horn helmet faceplate.',
+    'Blue Lambda Driver luminescence signals firm deterrence and extinguishes the moment an opponent yields.'
   ]
 }) - 1;
 $('#voidDetails').onclick = () => detailsFor(voidIndex);
-$('#lifeCount').textContent = (models.length - startIndex) + ' robots';
+$('#lifeCount').textContent = (models.length - startIndex) + ' scenes';
 
 lifeGroups.forEach(g => {
   const items = everyday

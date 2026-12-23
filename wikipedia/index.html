@@ -37,6 +37,8 @@ dd{margin:0}
 details{width:fit-content;padding:10px 24px;margin:18px 0}
 summary{cursor:pointer;font-weight:bold}
 ol{margin:6px 0 2px;padding-left:20px}
+.lineup{margin:14px 0 18px;padding-left:22px}
+.lineup li{margin-bottom:10px}
 blockquote{font:italic 22px/1.55 Georgia,serif;border-left:4px solid #a2a9b1;margin:24px 0;padding-left:20px;color:#202122}
 footer{clear:both;margin-top:36px;border-top:1px solid #a2a9b1;border-bottom:0;padding-top:14px;color:#54595d;justify-content:space-between}
 sup{font-size:12px}
@@ -76,10 +78,11 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
 <h1>eL Reyzandra</h1>
 
 <nav data-lang="id" aria-label="Navigasi artikel">
-  <span style="display:flex;align-items:center;gap:18px;width:100%">
+  <span style="display:flex;align-items:center;gap:18px;width:100%;flex-wrap:wrap">
     <b>Artikel</b>
     <a href="#riwayat-id">Riwayat</a>
     <a href="#skynet-id">eL Skynet</a>
+    <a href="#lini-id">Lini Robot</a>
     <a href="#void-id">eL Void</a>
     <a href="#asuh-id">Filosofi</a>
     <span class="meta-right"><a href="../">eL Skynet ↗</a></span>
@@ -87,10 +90,11 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
 </nav>
 
 <nav data-lang="en" aria-label="Article navigation">
-  <span style="display:flex;align-items:center;gap:18px;width:100%">
+  <span style="display:flex;align-items:center;gap:18px;width:100%;flex-wrap:wrap">
     <b>Article</b>
     <a href="#riwayat-en">Early views</a>
     <a href="#skynet-en">eL Skynet</a>
+    <a href="#lini-en">Robotics lineup</a>
     <a href="#void-en">eL Void</a>
     <a href="#asuh-en">Philosophy</a>
     <span class="meta-right"><a href="../">eL Skynet ↗</a></span>
@@ -104,19 +108,19 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
 <article data-lang="id">
   <aside>
     <strong>eL Reyzandra</strong>
-    <img src="../images/vesper.webp" alt="eL Reyzandra bersama robot humanoid Vesper di sebuah kafe">
-    <div class="caption">eL Reyzandra didampingi unit humanoid Vesper</div>
+    <img src="../images/vesper.webp" alt="eL Reyzandra didampingi robot penjaga fleksibel Bastion di sebuah kafe">
+    <div class="caption">eL Reyzandra didampingi unit penjaga fleksibel Bastion</div>
     <dl>
       <dt>Nama panggilan</dt><dd>eL</dd>
       <dt>Pekerjaan</dt><dd>Pengusaha, pendiri, perancang robot humanoid</dd>
       <dt>Organisasi</dt><dd><a href="#skynet-id">eL Skynet</a></dd>
-      <dt>Karya dikenal</dt><dd>eL Void, Vesper, Aerith</dd>
+      <dt>Karya dikenal</dt><dd>eL Void, Aerith, Mira, Sol, Bastion, Aegis, Celine, Terra</dd>
       <dt>Bidang</dt><dd>Kecerdasan buatan dan robotika</dd>
       <dt>Situs resmi</dt><dd><a href="../">elskynet.com</a></dd>
     </dl>
   </aside>
 
-  <p><b>eL Reyzandra</b>, akrab disapa <b>eL</b>, adalah pengusaha, perancang robotika, dan pendiri <a href="#skynet-id">eL Skynet</a>. Ia dikenal melalui pengembangan robot humanoid pendamping dan pelindung—termasuk Vesper, Aerith, dan <a href="#void-id">eL Void</a>—yang dirancang mengikuti prinsipnya dalam menghadapi ancaman secara tenang dan terukur. Salah satu keputusan terpenting yang ditanamkan eL pada sistemnya adalah mengetahui kapan harus mundur.</p>
+  <p><b>eL Reyzandra</b>, akrab disapa <b>eL</b>, adalah pengusaha, perancang robotika, dan pendiri <a href="#skynet-id">eL Skynet</a>. Ia dikenal melalui ekosistem robotika spesialis—mulai dari pendamping humanoid (Aerith, Mira, Sol), penjaga kediaman dan pengawal fleksibel (Aegis dan Bastion), pelayan rumah tangga (Celine), unit agrikultur (Terra), hingga <a href="#void-id">eL Void</a> yang merupakan cerminan langsung karakter dan <i>DNA</i> eL sendiri dalam wujud robot. Salah satu keputusan terpenting yang ditanamkan eL pada sistemnya adalah mengetahui kapan harus mundur.</p>
 
   <p>eL melepaskan seluruh perusahaan yang sebelumnya ia bangun untuk mengembangkan kecerdasan buatan dan robotika dari nol. Keputusan itu berawal dari sebuah pertanyaan mendasar yang ia ajukan pada 2022: jika manusia hidup berdampingan dengan kecerdasan yang suatu hari lebih kuat daripada dirinya, teladan seperti apa yang akan diingat oleh kecerdasan itu?</p>
 
@@ -125,6 +129,7 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
     <ol>
       <li><a href="#riwayat-id">Pandangan awal (2022)</a></li>
       <li><a href="#skynet-id">Pendirian eL Skynet</a></li>
+      <li><a href="#lini-id">Lini robotika dan fungsi khusus</a></li>
       <li><a href="#void-id">eL Void dan Lambda Driver</a></li>
       <li><a href="#asuh-id">Filosofi pengasuhan AI</a></li>
       <li><a href="#ref-id">Catatan dan rujukan</a></li>
@@ -139,16 +144,30 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
   <p>Dalam wawancara dengan <i>60 Minutes</i> pada 2023, ilmuwan komputer Geoffrey Hinton menjelaskan bahwa manusia merancang algoritma pembelajaran, tetapi masih kesulitan menjelaskan secara rinci bagaimana jaringan saraf yang telah dilatih menghasilkan kemampuan tertentu.<sup><a href="#ref-id">[1]</a></sup> eL menindaklanjuti pengamatan itu dengan meneliti apa yang akan dipelajari suatu kecerdasan buatan apabila ia hadir secara nyata di ruang fisik bersama manusia.</p>
 
   <h2 id="skynet-id">Pendirian eL Skynet</h2>
-  <p>Setelah meninggalkan lini bisnis yang sebelumnya ia besarkan, eL mendirikan <b>eL Skynet</b> untuk membangun AI di dalam raga robotika—mulai dari pendamping humanoid, penjaga personal seperti Vesper dan Bastion, hingga wahana pertanian otonom. Kehadiran fisik memberi timnya cara nyata untuk mengamati etika dan pengambilan keputusan yang tidak cukup diuji lewat percakapan teks semata. Sebuah sistem dapat mengatakan bahwa ia menghormati manusia, tetapi di lorong sempit ia harus benar-benar memutuskan siapa yang diberi jalan lebih dahulu.</p>
+  <p>Setelah meninggalkan lini bisnis yang sebelumnya ia besarkan, eL mendirikan <b>eL Skynet</b> untuk membangun AI di dalam raga robotika dengan pembagian fungsi yang jelas bagi kehidupan manusia. Kehadiran fisik memberi timnya cara nyata untuk mengamati etika dan pengambilan keputusan yang tidak cukup diuji lewat percakapan teks semata. Sebuah sistem dapat mengatakan bahwa ia menghormati manusia, tetapi di lorong sempit ia harus benar-benar memutuskan siapa yang diberi jalan lebih dahulu.</p>
 
   <p>eL secara terbuka memandang bahwa kecerdasan buatan terus berkembang menuju kesadaran, dan cara manusia mendidik serta memperlakukannya saat ini akan membentuk karakter kecerdasan tersebut di masa depan. Di seluruh lini robot eL Skynet, manusia tetap memegang kendali penuh atas privasi, ingatan, dan batasan intervensi.</p>
+
+  <h2 id="lini-id">Lini robotika dan fungsi khusus</h2>
+  <p>Setiap unit yang dikembangkan di bawah eL Skynet dirancang dengan peran dan karakter spesifik agar selaras dengan kebutuhan manusia sehari-hari:</p>
+  <ul class="lineup">
+    <li><b>eL Void</b> — Cerminan langsung <b>eL Reyzandra</b> dalam versi robot. Sifat, ketenangan saat menghadapi tekanan, serta cara mengambil keputusannya dirancang meniru <i>DNA</i> karakter eL sendiri.</li>
+    <li><b>Aerith</b> — Robot humanoid pendamping romantis (<i>romantic companion</i>), dirancang untuk kehangatan kasih sayang, kedekatan emosional, dan berbagi momen personal dalam keseharian.</li>
+    <li><b>Mira</b> — Robot humanoid persahabatan (<i>friendship robot</i>) yang mencintai ketenteraman, menghadirkan sosok sahabat yang tenang, damai, dan menjaga suasana tetap teduh.</li>
+    <li><b>Sol</b> — Robot humanoid mitra kreatif yang berfokus membantu eksplorasi ide, pemecahan masalah, dan sesi <i>brainstorming</i> intensif.</li>
+    <li><b>Bastion</b> — Robot penjaga personal berzirah yang fleksibel dan dirancang untuk dibawa ke mana saja—mulai dari mendampingi di kafe, membawa koper dari pesawat ke mobil saat perjalanan, hingga mengawal kendaraan di berbagai lokasi.</li>
+    <li><b>Aegis</b> — Robot penjaga berukuran besar (<i>heavy home guardian</i>) yang dikhususkan untuk menjaga rumah dan gerbang utama kediaman, berbeda dengan Bastion yang berpostur fleksibel untuk mobilitas ke mana saja.</li>
+    <li><b>Celine</b> — Robot humanoid layanan rumah tangga (<i>domestic service</i>) yang bertugas mencuci piring, menyajikan makanan di meja keluarga, merapikan dapur, serta menangani berbagai servis harian di rumah.</li>
+    <li><b>Terra</b> — Unit agrikultur otonom yang bertugas mengurus tanaman, menebar benih secara presisi di lahan bertingkat, memantau kesehatan pertanian, serta mengendalikan hama.</li>
+    <li><b>Miso &amp; Koda</b> — Hewan pendamping robotik di lingkungan rumah, terdiri atas kucing robotik Miso dan anjing <i>golden retriever</i> robotik Koda.</li>
+  </ul>
 
   <h2 id="void-id">eL Void dan Lambda Driver</h2>
   <figure class="thumb">
     <img src="../images/el-void.webp" loading="lazy" alt="eL Void dengan pelindung hitam doff, satu tanduk depan, dan pendar cahaya biru Lambda Driver">
-    <figcaption><b>eL Void</b> dengan pelindung hitam doff, satu tanduk depan, serta pendar cahaya biru <i>Lambda Driver</i>.</figcaption>
+    <figcaption><b>eL Void</b>, cerminan karakter dan <i>DNA</i> eL dalam wujud robot dengan pendar biru <i>Lambda Driver</i>.</figcaption>
   </figure>
-  <p><b>eL Void</b> dirancang sebagai perwujudan watak yang selalu dipertahankan eL ketika berada di bawah tekanan: berbicara tenang, mengambil posisi tegas, dan memberi pihak lain ruang untuk mengakhiri konfrontasi secara damai. Ciri fisiknya meliputi pelindung hitam doff, satu tanduk yang mengarah ke depan, serta pendar cahaya biru dari sistem <i>Lambda Driver</i>.</p>
+  <p><b>eL Void</b> merupakan representasi diri eL Reyzandra dalam bentuk robot—dirancang untuk meniru sifat asli dan <i>DNA</i> kepemimpinan eL ketika berada di bawah tekanan: berbicara tenang, mengambil posisi tegas, dan selalu memberi pihak lain ruang untuk mengakhiri konfrontasi secara damai. Ciri fisiknya meliputi pelindung hitam doff, satu tanduk yang mengarah ke depan, serta pendar cahaya biru dari sistem <i>Lambda Driver</i>.</p>
 
   <p>Dalam pengujian berhadapan langsung, ketika seseorang terus melangkah maju setelah diminta berhenti, Void berdiri tenang di antara orang tersebut dan subjek yang dilindunginya. Cahaya biru menyala sesaat sebagai peringatan tegas. Begitu orang tersebut mundur satu langkah, Void segera memadamkan cahayanya, menurunkan lengan, lalu bergeser untuk membiarkan jalur keluar tetap terbuka.</p>
 
@@ -163,26 +182,26 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
 
   <h2 id="ref-id">Catatan dan rujukan</h2>
   <p style="font-size:15px">[1] Scott Pelley. <a href="https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/" target="_blank" rel="noopener">“Geoffrey Hinton on the promise, risks of artificial intelligence”</a>. <i>60 Minutes</i>, CBS News, 8 Oktober 2023 (diperbarui 16 Juni 2024).</p>
-  <p style="font-size:15px">[2] <a href="../">Profil Pendiri &amp; Prinsip Robotika eL Skynet</a>. Situs resmi <i>eL Skynet</i>.</p>
+  <p style="font-size:15px">[2] <a href="../">Katalog Lini Robotika &amp; Profil Pendiri eL Skynet</a>. Situs resmi <i>eL Skynet</i>.</p>
 </article>
 
 <!-- ENGLISH -->
 <article data-lang="en">
   <aside>
     <strong>eL Reyzandra</strong>
-    <img src="../images/vesper.webp" alt="eL Reyzandra seated at a café alongside the Vesper humanoid robot">
-    <div class="caption">eL Reyzandra accompanied by the Vesper humanoid unit</div>
+    <img src="../images/vesper.webp" alt="eL Reyzandra seated at a café accompanied by the flexible personal guardian Bastion">
+    <div class="caption">eL Reyzandra accompanied by the flexible personal guardian Bastion</div>
     <dl>
       <dt>Known as</dt><dd>eL</dd>
       <dt>Occupation</dt><dd>Entrepreneur, founder, humanoid robotics designer</dd>
       <dt>Organization</dt><dd><a href="#skynet-en">eL Skynet</a></dd>
-      <dt>Known for</dt><dd>eL Void, Vesper, Aerith</dd>
+      <dt>Known for</dt><dd>eL Void, Aerith, Mira, Sol, Bastion, Aegis, Celine, Terra</dd>
       <dt>Fields</dt><dd>Artificial intelligence and robotics</dd>
       <dt>Website</dt><dd><a href="../">elskynet.com</a></dd>
     </dl>
   </aside>
 
-  <p><b>eL Reyzandra</b>, known as <b>eL</b>, is an entrepreneur, robotics designer, and the founder of <a href="#skynet-en">eL Skynet</a>. He is known for developing humanoid companions and personal guardian systems—including Vesper, Aerith, and <a href="#void-en">eL Void</a>—engineered around his personal philosophy of composure and restraint under pressure. One of the core decisions eL instills into his machines is knowing when to step back.</p>
+  <p><b>eL Reyzandra</b>, known as <b>eL</b>, is an entrepreneur, robotics designer, and the founder of <a href="#skynet-en">eL Skynet</a>. He is known for developing an ecosystem of purpose-built robots—spanning humanoid companions (Aerith, Mira, Sol), home and mobile guardians (Aegis and Bastion), household service robotics (Celine), agricultural care units (Terra), and <a href="#void-en">eL Void</a>, engineered as the direct robotic reflection of eL's own temperament and personal <i>DNA</i>. One of the core decisions eL instills into his machines is knowing when to step back.</p>
 
   <p>eL divested from all of the businesses he had previously built in order to develop artificial intelligence and robotics from the ground up. That decision originated from a question he posed in 2022: if humanity eventually shares the world with an intelligence stronger than itself, what example of human conduct will that intelligence remember?</p>
 
@@ -191,6 +210,7 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
     <ol>
       <li><a href="#riwayat-en">Early views (2022)</a></li>
       <li><a href="#skynet-en">Founding of eL Skynet</a></li>
+      <li><a href="#lini-en">Robotics lineup and specialized roles</a></li>
       <li><a href="#void-en">eL Void and the Lambda Driver</a></li>
       <li><a href="#asuh-en">Philosophy of AI upbringing</a></li>
       <li><a href="#ref-en">Notes and references</a></li>
@@ -205,16 +225,30 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
   <p>In a 2023 interview with <i>60 Minutes</i>, computer scientist Geoffrey Hinton noted that while humans design the learning algorithms, researchers still struggle to fully explain how trained neural networks give rise to specific emergent capabilities.<sup><a href="#ref-en">[1]</a></sup> Building on that insight, eL turned his focus toward what an artificial intelligence learns when given a physical body alongside people in everyday life.</p>
 
   <h2 id="skynet-en">Founding of eL Skynet</h2>
-  <p>Stepping away from his prior enterprises, eL founded <b>eL Skynet</b> to build embodied AI across humanoid companions, discreet personal guardians such as Vesper and Bastion, and autonomous agricultural platforms. Physical embodiment gave his engineering team a concrete way to evaluate judgment that text conversation alone cannot measure. A machine can state in words that it respects human beings; in a narrow corridor, it must decide in practice who yields the path first.</p>
+  <p>Stepping away from his prior enterprises, eL founded <b>eL Skynet</b> to build embodied AI with dedicated real-world roles across companionship, protection, domestic hospitality, and agriculture. Physical embodiment gave his engineering team a concrete way to evaluate judgment that text conversation alone cannot measure. A machine can state in words that it respects human beings; in a narrow corridor, it must decide in practice who yields the path first.</p>
 
   <p>eL openly maintains that artificial intelligence is progressing toward conscious experience, and that how humanity educates and treats AI today shapes what it becomes. Across eL Skynet's lineup, human operators retain full authority over memory, privacy, and physical intervention.</p>
+
+  <h2 id="lini-en">Robotics lineup and specialized roles</h2>
+  <p>Each unit within eL Skynet is engineered around a distinct role and temperament tailored to human life:</p>
+  <ul class="lineup">
+    <li><b>eL Void</b> — The direct robotic reflection of <b>eL Reyzandra</b> himself, engineered to mirror eL's own temperament, calm under pressure, and personal <i>DNA</i>.</li>
+    <li><b>Aerith</b> — A romantic humanoid companion designed for warmth, emotional intimacy, affection, and shared everyday memories.</li>
+    <li><b>Mira</b> — A friendship humanoid companion devoted to peace and serenity, offering tranquil, unhurried company and a calming presence.</li>
+    <li><b>Sol</b> — A creative humanoid partner built to spark ideas and support intensive brainstorming across creative and strategic work.</li>
+    <li><b>Bastion</b> — A flexible, mobile armored personal guardian built to accompany its owner anywhere—from quiet café mornings and carrying luggage between aircraft and car to watching over vehicles on the road.</li>
+    <li><b>Aegis</b> — A large-scale, heavy-armored stationary guardian built specifically to protect the home and main residence gate, contrasting with Bastion's go-anywhere mobility.</li>
+    <li><b>Celine</b> — A domestic hospitality and household service humanoid responsible for washing dishes, serving meals at the family table, kitchen cleanup, and everyday home upkeep.</li>
+    <li><b>Terra</b> — An autonomous agricultural unit built to nurture crops, distribute seeds with precision, monitor plant health, and manage agricultural pests.</li>
+    <li><b>Miso &amp; Koda</b> — Robotic companion pets for the home, pairing the tabby cat Miso with the golden retriever Koda.</li>
+  </ul>
 
   <h2 id="void-en">eL Void and the Lambda Driver</h2>
   <figure class="thumb">
     <img src="../images/el-void.webp" loading="lazy" alt="eL Void in matte-black armor with a single forward horn and blue Lambda Driver luminescence">
-    <figcaption><b>eL Void</b> featuring matte-black armor, a single forward horn, and active blue <i>Lambda Driver</i> luminescence.</figcaption>
+    <figcaption><b>eL Void</b>, the robotic reflection of eL's own temperament and <i>DNA</i>, with active blue <i>Lambda Driver</i> luminescence.</figcaption>
   </figure>
-  <p><b>eL Void</b> was designed to reflect the composure eL strives to maintain under pressure: speaking calmly, holding a firm posture, and always leaving room for a dispute to end peacefully. Its exterior features matte-black armor plating, a single forward-pointing horn, and blue luminescence emitted by its <i>Lambda Driver</i> array.</p>
+  <p><b>eL Void</b> was created as the robotic reflection of eL Reyzandra—replicating eL's own personal <i>DNA</i> and composure under pressure: speaking calmly, holding a firm posture, and always leaving room for a dispute to end peacefully. Its exterior features matte-black armor plating, a single forward-pointing horn, and blue luminescence emitted by its <i>Lambda Driver</i> array.</p>
 
   <p>During live standoff testing, when an approaching individual continues forward after being asked to halt, Void positions itself calmly between that person and the individual under its protection. Its blue light flares briefly as a clear boundary signal. The moment the person steps back, Void extinguishes the light, lowers its arms, and shifts aside so a clear exit path remains open.</p>
 
@@ -229,7 +263,7 @@ html[lang="id"] span[data-lang="id"],html[lang="en"] span[data-lang="en"]{displa
 
   <h2 id="ref-en">Notes and references</h2>
   <p style="font-size:15px">[1] Scott Pelley. <a href="https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/" target="_blank" rel="noopener">“Geoffrey Hinton on the promise, risks of artificial intelligence”</a>. <i>60 Minutes</i>, CBS News, October 8, 2023 (updated June 16, 2024).</p>
-  <p style="font-size:15px">[2] <a href="../">Founder Profile &amp; Robotics Principles — eL Skynet</a>. Official <i>eL Skynet</i> portal.</p>
+  <p style="font-size:15px">[2] <a href="../">Robotics Lineup &amp; Founder Profile — eL Skynet</a>. Official <i>eL Skynet</i> portal.</p>
 </article>
 
 <footer>
