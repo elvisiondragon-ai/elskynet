@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b0c">
+<title>EL SKYNET — Robotics for a better world</title>
+<meta name="description" content="Explore EL Skynet’s robotics concepts for companionship, safer public spaces and precision agriculture.">
+<link rel="preload" as="image" href="images/aerith.webp">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>
+<header id="home"><div class="wrap bar">
+<a class="brand" href="#home"><img src="mark.svg" alt="">EL SKYNET</a>
+<nav id="navigation"><a href="#robots">Robotics</a><a href="#companions">Companions</a><a href="#mission">Our vision</a><a href="#principles">Principles</a></nav>
+<a class="button outline" href="#contact">Get in touch <svg class="up"><use href="#arrow"/></svg></a>
+<button id="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<main>
+<section id="hero" aria-label="Featured robot concepts" aria-roledescription="carousel">
+<div class="backdrops">
+<img class="active" src="images/aerith.webp" alt="Aerith, a humanoid with a ceramic cheek, braided chestnut hair and a titanium neck" fetchpriority="high">
+<img src="images/sentinel.webp" alt="Sentinel, a white patrol robot with a light across its visor" aria-hidden="true">
+<img src="images/terra.webp" alt="Terra spreading seeds above terraced rice fields" aria-hidden="true">
+</div>
+<div class="wrap stage">
+<div class="intro" aria-live="polite" aria-atomic="true">
+<div class="tag"><i></i><span id="domain">Humanoid robotics</span></div>
+<h1>Robotics for<br><span>a better world.</span></h1>
+<p id="lead">Meet Aerith, a companion concept exploring what it means for a machine to listen, remember and keep us company.</p>
+<button class="button solid" id="explore"><span>Discover Aerith</span><svg><use href="#arrow"/></svg></button>
+</div>
+<div class="control">
+<div class="selectors" aria-label="Select a model">
+<button aria-pressed="true"><small>01</small> Aerith</button>
+<button aria-pressed="false"><small>02</small> Sentinel</button>
+<button aria-pressed="false"><small>03</small> Terra</button>
+</div>
+<div class="arrows"><button aria-label="Previous robot" class="circle prev"><svg><use href="#arrow"/></svg></button><button aria-label="Next robot" class="circle next"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</div>
+</section>
+<section id="robots" class="wrap block">
+<div class="kicker">01 / Robotics</div>
+<div class="heading"><h2>Built around<br>human needs<span>.</span></h2><p>Three design studies, each starting with a different question. Explore the ideas behind our robots and where people stay in control.</p></div>
+<div class="cards">
+<button class="card" data-model="0"><img loading="lazy" src="images/aerith.webp" alt=""><span class="code">A–01</span><span class="caption"><small>Companionship</small>Aerith</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
+<button class="card" data-model="1"><img loading="lazy" src="images/sentinel.webp" alt=""><span class="code">S–02</span><span class="caption"><small>Public safety</small>Sentinel</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
+<button class="card" data-model="2"><img loading="lazy" src="images/terra.webp" alt=""><span class="code">T–03</span><span class="caption"><small>Agriculture</small>Terra</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
+</div>
+</section>
+<section id="companions" class="tint">
+<div class="wrap block split">
+<div class="portrait"><img id="face" src="images/aerith.webp" loading="lazy" alt="Aerith companion concept portrait"><span class="code" id="unit">A–01</span></div>
+<div class="profile"><div class="kicker">02 / Companion series</div>
+<h2>A little more<br>company<span>.</span></h2>
+<div class="names" aria-label="Companion profiles"><button aria-pressed="true">Aerith</button><button aria-pressed="false">Mira</button><button aria-pressed="false">Sol</button></div>
+<div aria-live="polite"><h3 id="personality">A familiar voice</h3><p id="about">Imagine coming home to a conversation that picks up where you left off. Aerith explores long-term companionship with a memory you can review, edit or clear.</p></div>
+<button id="profileLink" class="link">Explore the concept <svg class="up"><use href="#arrow"/></svg></button>
+</div></div>
+</section>
+<section id="mission" class="wrap block split">
+<div><div class="kicker">03 / Our vision</div>
+<h2>Why we started<span>.</span></h2>
+<p>EL Skynet began with a story about a man building a companion called Aerith. One question stayed with us. What would a robot need to understand before we welcomed it into our lives?</p>
+<p>Today we explore that question at home, in public spaces and on farms. In each setting, the person closest to the work should decide when the machine helps and when it stops.</p>
+</div>
+<figure><img loading="lazy" src="images/founder.webp" alt="An artistic portrait of the founder studying Aerith’s mechanical face in the workshop"><figcaption>Founder & Aerith &nbsp; / &nbsp; Concept artwork</figcaption></figure>
+</section>
+<section id="principles" class="wrap block split">
+<div><div class="kicker">04 / Principles</div><h2>People stay<br>in control<span>.</span></h2></div>
+<div class="principles">
+<details open><summary>Consent and privacy</summary><p>A companion should ask before saving a memory. People should be able to see what it remembers, delete it, and switch off listening at any time.</p></details>
+<details><summary>Safety without force</summary><p>Sentinel’s proposed role is to spot hazards and call a trained responder. It would carry no weapons, identify no faces and leave interventions to people.</p></details>
+<details><summary>Farmer-led automation</summary><p>Terra’s flight plan starts with boundaries drawn by a grower. The operator reviews the route, selects the seed rate and can stop a pass.</p></details>
+<details><summary>Honest relationships</summary><p>Our companion concepts would always identify themselves as machines. Their purpose is to support everyday routines and human connection, without pressuring anyone to stay engaged.</p></details>
+</div>
+</section>
+<section id="contact"><div class="wrap block"><div class="tag"><i></i>Research & partnerships</div><h2>Let’s build together<span>.</span></h2><p>Working in robotics, agriculture or human–machine interaction? Tell us which concept you’d like to explore.</p>
+<a class="button solid" href="mailto:support@elvisiongroup.com?subject=EL%20Skynet%20%7C%20Partnership">support@elvisiongroup.com <svg class="up"><use href="#arrow"/></svg></a>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#home"><img src="mark.svg" alt="">EL SKYNET</a><p>© 2026 EL Skynet. AI-generated concept imagery. Designs are exploratory and unavailable for purchase.</p><a class="link" href="#home">Back to top <svg><use href="#arrow"/></svg></a></footer>
+<dialog id="model" aria-labelledby="modelName"><div class="modal">
+<button class="circle close" aria-label="Close details">×</button>
+<img id="modelImg" alt="">
+<div class="brief"><div class="kicker" id="category"></div><h2 id="modelName"></h2><p id="purpose"></p><ul id="features"></ul>
+<a class="button solid" id="enquire">Discuss this concept <svg class="up"><use href="#arrow"/></svg></a></div>
+</div></dialog>
+</body></html>
