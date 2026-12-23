@@ -237,85 +237,86 @@ if ('IntersectionObserver' in window) {
 
 const aerithArchive = [
   {
-    file: '01_hujan.png', code: '01', group: 'Origin',
+    src: 'images/aerith/01_hujan.webp', code: '01', group: 'Origin',
     title: 'Rainy Evening',
     desc: 'A quiet night by the rain-streaked window where the first question about companionship began.'
   },
   {
-    file: '02_ide.png', code: '02', group: 'Origin',
+    src: 'images/aerith/02_ide.webp', code: '02', group: 'Origin',
     title: 'The Blueprint',
     desc: 'Studying neural topology, wireframe facial geometry, and balanced humanoid proportions.'
   },
   {
-    file: '03_rangka_wajah.png', code: '03', group: 'Origin',
+    src: 'images/aerith/03_rangka_wajah.webp', code: '03', group: 'Origin',
     title: 'Cranial Frame',
     desc: 'Hand-calibrating Aerith’s articulated titanium skull and optical assemblies at the workbench.'
   },
   {
-    file: '04_kerangka.png', code: '04', group: 'Origin',
+    src: 'images/aerith/04_kerangka.webp', code: '04', group: 'Origin',
     title: 'Full Endoskeleton',
     desc: 'Wiring the full-body mechanical chassis and luminous pathways inside the workshop rig.'
   },
   {
-    file: '05_silikon.png', code: '05', group: 'Origin',
+    src: 'images/aerith/05_silikon.webp', code: '05', group: 'Origin',
     title: 'Synthetic Skin',
     desc: 'Fitting the lifelike dermal layer gently over the precision mechanical frame.'
   },
   {
-    file: 'aerith_half_robot_clean.jpg', code: '06', group: 'Origin',
+    src: 'images/aerith/aerith_half_robot_clean.webp', code: '06', group: 'Origin',
     title: 'Half Mechanical',
     desc: 'Between machine and companion—exposed titanium optics beside finished synthetic skin.'
   },
   {
-    file: '06_aerith.png', code: '07', group: 'Origin',
+    src: 'images/aerith/06_aerith.webp', code: '07', group: 'Origin',
     title: 'First Awakening',
     desc: 'Aerith comes online in the workshop at dusk beside a yellow lily.'
   },
   {
-    file: '07_sentuhan.png', code: '08', group: 'Origin',
+    src: 'images/aerith/07_sentuhan.webp', code: '08', group: 'Origin',
     title: 'First Touch',
     desc: 'Delivering gentle tactile responsiveness and calm, human-paced interaction.'
   },
   {
-    file: '08_pelukan.png', code: '09', group: 'Origin',
+    src: 'images/aerith/08_pelukan.webp', code: '09', group: 'Origin',
     title: 'Sunset Balcony',
     desc: 'Stepping beyond the workbench as golden hour settles across the skyline.'
   },
   {
-    file: '09_senja.png', code: '10', group: 'Origin',
+    src: 'images/aerith/09_senja.webp', code: '10', group: 'Origin',
     title: 'Golden Hour',
     desc: 'A quiet moment at sunset—studying warmth, presence, and familiarity.'
+  }
+];
+
+const founderPhotos = [
+  {
+    src: 'images/founder.webp', code: '01', group: 'Founder',
+    title: 'Founder & Aerith',
+    desc: 'In the workshop—calibrating Aerith’s facial mechanics.'
   },
   {
-    file: 'Man and robot walking beside a jet.png', code: '11', group: 'Archive', pos: '50% 35%',
-    title: 'On the Apron',
-    desc: 'Walking beside a private jet with a humanoid assistant carrying luggage.'
-  },
-  {
-    file: 'Membaca Majalah di Kabin Jet Pribadi.png', code: '12', group: 'Archive', pos: '64% 30%',
+    src: 'images/founder-cabin.webp', code: '02', group: 'Founder',
     title: 'In the Cabin',
-    desc: 'Founder archive—reviewing blueprints and field notes aboard the cabin.'
+    desc: 'Founder profile—reviewing blueprints and field notes between flights.'
   },
   {
-    file: 'White linen shirt buttoned higher.png', code: '13', group: 'Archive',
+    src: 'images/founder-deck.webp', code: '03', group: 'Founder',
     title: 'On Deck',
-    desc: 'Founder archive portrait overlooking the coast.'
+    desc: 'Founder profile portrait overlooking the coast.'
   }
 ];
 
 const lightbox = $('#lightbox');
+let lightboxItems = aerithArchive;
 let lightboxIndex = 0;
 
-function aerithSrc(item) {
-  return 'images/aerith/' + encodeURIComponent(item.file);
-}
-
-function showLightbox(index) {
-  lightboxIndex = (index + aerithArchive.length) % aerithArchive.length;
-  const item = aerithArchive[lightboxIndex];
-  $('#lightboxImg').src = aerithSrc(item);
+function showLightbox(index, items = lightboxItems) {
+  lightboxItems = items;
+  lightboxIndex = (index + lightboxItems.length) % lightboxItems.length;
+  const item = lightboxItems[lightboxIndex];
+  $('#lightboxImg').src = item.src;
   $('#lightboxImg').alt = item.title + ' — ' + item.desc;
-  $('#lightboxMeta').textContent = item.code + ' / ' + String(aerithArchive.length).padStart(2, '0') + ' · ' + item.group;
+  $('#lightboxMeta').textContent = item.code + ' / ' + String(lightboxItems.length).padStart(2, '0') + ' · ' + item.group;
   $('#lightboxTitle').textContent = item.title;
   $('#lightboxDesc').textContent = item.desc;
   if (!lightbox.open) lightbox.showModal();
@@ -328,29 +329,23 @@ function renderAerithGrid(container) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'aerithItem';
-    btn.dataset.group = item.group;
-    const styleAttr = item.pos ? ' style="object-position:' + item.pos + '"' : '';
     btn.innerHTML =
-      '<span class="aerithThumb"><img loading="lazy" decoding="async" src="' + aerithSrc(item) + '" alt="' + item.title + '"' + styleAttr + '><span class="code">' + item.code + '</span></span>' +
+      '<span class="aerithThumb"><img loading="eager" decoding="async" src="' + item.src + '" alt="' + item.title + '"><span class="code">' + item.code + '</span></span>' +
       '<span class="aerithInfo"><strong>' + item.title + '</strong><span>' + item.desc + '</span></span>';
-    btn.onclick = () => showLightbox(index);
+    btn.onclick = () => showLightbox(index, aerithArchive);
     container.append(btn);
   });
 }
+
+all('.founderTrigger').forEach(btn => {
+  btn.onclick = () => showLightbox(Number(btn.dataset.founder), founderPhotos);
+});
 
 const aerithDrawer = $('#aerithDrawer');
 const aerithGrid = $('#aerithGrid');
 if (aerithDrawer && aerithGrid) {
   aerithDrawer.addEventListener('toggle', () => {
     if (aerithDrawer.open) renderAerithGrid(aerithGrid);
-  });
-  const drawerFilterButtons = all('.drawerFilters button');
-  drawerFilterButtons.forEach(button => button.onclick = () => {
-    drawerFilterButtons.forEach(b => b.setAttribute('aria-pressed', b === button));
-    const filter = button.dataset.filter;
-    for (const card of aerithGrid.children) {
-      card.hidden = filter !== 'All' && card.dataset.group !== filter;
-    }
   });
 }
 
@@ -361,6 +356,25 @@ if (modalAerithDrawer && modalAerithGrid) {
     if (modalAerithDrawer.open) renderAerithGrid(modalAerithGrid);
   });
 }
+
+const preloadedImages = [];
+function preloadAllMedia() {
+  renderAerithGrid(aerithGrid);
+  renderAerithGrid(modalAerithGrid);
+  const urls = [
+    ...aerithArchive.map(i => i.src),
+    ...founderPhotos.map(i => i.src),
+    ...models.map(source)
+  ];
+  [...new Set(urls)].forEach(url => {
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = url;
+    if (img.decode) img.decode().catch(() => {});
+    preloadedImages.push(img);
+  });
+}
+setTimeout(preloadAllMedia, 1000);
 
 if (lightbox) {
   $('.lightboxClose').onclick = () => lightbox.close();
