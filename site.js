@@ -302,7 +302,7 @@ const aerithArchive = [
 
 const founderPhotos = [
   {
-    src: 'images/founder.webp', code: '01', group: 'Founder',
+    src: 'images/founder.webp?v=6', code: '01', group: 'Founder',
     title: 'Founder & Aerith',
     desc: 'In the workshop—calibrating Aerith’s facial mechanics.'
   },
