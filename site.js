@@ -105,7 +105,7 @@ function detailsFor(index) {
     li.textContent = text;
     return li;
   }));
-  $('#enquire').href = 'mailto:support@elvisiongroup.com?subject=' + encodeURIComponent('EL Skynet | ' + m.name);
+  $('#enquire').href = 'mailto:support@elskynet.com?subject=' + encodeURIComponent('EL Skynet | ' + m.name);
   const modalDrawer = $('#modalAerithDrawer');
   if (modalDrawer) {
     modalDrawer.hidden = index !== 0;
