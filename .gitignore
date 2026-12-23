@@ -1,0 +1,3 @@
+# Exclude sensitive/private files marked with "jangan"
+*jangan*
+.DS_Store
