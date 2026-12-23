@@ -313,3 +313,23 @@ nav{gap:11px;font-size:12px}.bar .brand{font-size:15px}.bar .outline{padding:9px
 .modalDrawer .drawerBody{padding:16px 20px 22px}
 .lightboxCaption{flex-direction:column;align-items:flex-start;padding:16px 18px 20px}
 }
+
+/* VOID — full-height views preserve the operator and the suit in frame. */
+.voidIntro{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin:32px 0}
+.voidIntro h3{font-size:clamp(32px,3.5vw,58px);letter-spacing:-.05em;margin:0;line-height:1.06}
+.voidIntro h3 span,.voidGallery button:hover{color:var(--mint)}
+.voidGallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:26px}
+.voidGallery button{text-align:left}
+.voidGallery img{height:auto;border-radius:16px;outline:1px solid transparent;outline-offset:-1px}
+.voidGallery button:hover img{outline-color:var(--mint)}
+.voidGallery span{display:block;margin-top:12px;font:500 12px/1.5 monospace;text-transform:uppercase;letter-spacing:.08em}
+#lightbox{overflow-y:auto}
+@media(max-width:760px){
+.voidIntro{grid-template-columns:1fr;gap:14px;margin:22px 0}
+.voidGallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:5px;margin:0 -5px 18px}
+.voidGallery button{flex:0 0 min(82%,340px);scroll-snap-align:center}
+#lifeFilters{flex-wrap:nowrap;overflow-x:auto;padding:5px;scrollbar-width:thin}
+#lifeFilters button{flex:none}
+#lifeCount{overflow:hidden}
+#lightboxImg{max-height:55svh}
+}

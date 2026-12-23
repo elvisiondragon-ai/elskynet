@@ -185,7 +185,18 @@ const lifeGroups = [
 const lifeGrid = $('#lifeGrid');
 const startIndex = models.length;
 models.push(...everyday);
-$('#lifeCount').textContent = everyday.length + ' robots';
+const voidIndex = models.push({
+  name:'VOID', code:'V–13', group:'Human-operated exosuit concept',
+  alt:'A human operator stands next to the open VOID exosuit.',
+  purpose:'The person inside is the pilot. This design study explores how a human body could fit inside a larger articulated frame.',
+  features:[
+    'The front panels swing apart to give the operator room to enter.',
+    'The raised helmet reveals the position of the wearer’s head above the chest plate.',
+    'The rear illustration explores the outer shell. Its blue energy effects are artistic details.'
+  ]
+}) - 1;
+$('#voidDetails').onclick = () => detailsFor(voidIndex);
+$('#lifeCount').textContent = (models.length - startIndex) + ' robots';
 
 lifeGroups.forEach(g => {
   const items = everyday
@@ -307,6 +318,12 @@ const founderPhotos = [
 ];
 
 const lightbox = $('#lightbox');
+const voidViews = all('.voidGallery button').map((button, index) => {
+  const img = button.querySelector('img');
+  const [code, title] = button.querySelector('span').textContent.split(' / ');
+  button.onclick = () => showLightbox(index, voidViews);
+  return {src: img.src, code, title, group:'VOID', desc:img.alt};
+});
 let lightboxItems = aerithArchive;
 let lightboxIndex = 0;
 

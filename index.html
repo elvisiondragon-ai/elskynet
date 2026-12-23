@@ -8,8 +8,8 @@
 <meta name="description" content="Meet EL Skynet’s humanoid companions, robotic pets, home guardians, travel assistants and agricultural drones.">
 <link rel="preload" as="image" href="images/aerith.webp">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="site.js?v=2" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="site.js?v=3" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>
@@ -47,14 +47,28 @@
 <div class="kicker">01 / Everyday life</div>
 <div class="heading"><h2 id="lifeTitle">Life alongside<br>robots<span>.</span></h2><p>Who carries the bags after a flight, keeps quiet company over morning coffee, or serves the table while everyone’s talking? Every unit in daily life, all in one view.</p></div>
 <div class="lifeTools"><div id="lifeFilters" role="navigation" aria-label="Jump to category">
-<button aria-pressed="true" data-target="All">All</button><button aria-pressed="false" data-target="Dining">Dining</button><button aria-pressed="false" data-target="Coffee">Coffee</button><button aria-pressed="false" data-target="Travel">Travel</button><button aria-pressed="false" data-target="Pets">Pets</button><button aria-pressed="false" data-target="Guardians">Guardians</button>
-</div><small id="lifeCount" role="status">7 robots</small></div>
+<button aria-pressed="true" data-target="All">All</button><button aria-pressed="false" data-target="VOID">VOID</button><button aria-pressed="false" data-target="Dining">Dining</button><button aria-pressed="false" data-target="Coffee">Coffee</button><button aria-pressed="false" data-target="Travel">Travel</button><button aria-pressed="false" data-target="Pets">Pets</button><button aria-pressed="false" data-target="Guardians">Guardians</button>
+</div><small id="lifeCount" role="status">8 robots</small></div>
 <template id="sceneTemplate">
 <article><button class="sceneButton"><span class="scenePhoto"><img loading="lazy" decoding="async" alt=""><span class="code"></span></span>
 <span class="sceneLabel"><span class="sceneCopy"><strong></strong><span class="setting"></span><span class="sceneDesc"></span></span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></span>
 </button></article>
 </template>
-<div id="lifeGrid" class="lifeSections"></div>
+<div id="lifeGrid" class="lifeSections">
+<section class="lifeGroup" id="life-void" data-group="VOID" aria-labelledby="voidTitle">
+<div class="lifeGroupHead"><h3 id="voidTitle">VOID</h3><span class="kicker">V–13 / Exosuit concept</span></div>
+<div class="voidIntro">
+<h3>Step inside the machine<span>.</span></h3>
+<p>VOID is a full-body robotic suit for one human operator. The chest opens and the helmet lifts to reveal a padded frame. Once inside, the wearer occupies the centre of the machine.</p>
+</div>
+<div class="voidGallery" role="group" aria-label="VOID design views">
+<button type="button"><img loading="lazy" src="images/void.webp" width="1122" height="1402" alt="An operator stands beside VOID with the helmet raised and the chest panels open."><span>01 / Open frame</span></button>
+<button type="button"><img loading="lazy" src="images/void-operator.webp" width="1122" height="1402" alt="The operator inside VOID with his face visible under the raised helmet."><span>02 / Operator inside</span></button>
+<button type="button"><img loading="lazy" src="images/void-rear.webp" width="1122" height="1402" alt="Rear view of VOID in concept art with stylised blue light effects."><span>03 / Rear concept</span></button>
+</div>
+<button type="button" id="voidDetails" class="button outline">Explore VOID <svg class="up"><use href="#arrow"/></svg></button>
+</section>
+</div>
 </section>
 <section id="robots" class="wrap block">
 <div class="kicker">02 / Robotics</div>
