@@ -38,7 +38,7 @@ const slides = all('.backdrops img');
 const tabs = all('.selectors button');
 const profiles = all('.names button');
 const modal = $('#model');
-const source = m => 'images/' + m.name.toLowerCase() + '.webp';
+const source = m => m.img || ('images/' + m.name.toLowerCase() + '.webp');
 let slide = 0, profile = 0;
 
 function selectSlide(n) {
@@ -186,13 +186,14 @@ const lifeGrid = $('#lifeGrid');
 const startIndex = models.length;
 models.push(...everyday);
 const voidIndex = models.push({
-  name:'VOID', code:'V–13', group:'Human-operated exosuit concept',
-  alt:'A human operator stands next to the open VOID exosuit.',
-  purpose:'The person inside is the pilot. This design study explores how a human body could fit inside a larger articulated frame.',
+  name:'eL VOID', code:'V–13', group:'Lambda Driver exosuit',
+  img:'images/el-void.webp',
+  alt:'eL VOID with matte-black armour, a single forward horn and active blue Lambda Driver luminescence.',
+  purpose:'The person inside is the pilot. eL VOID combines an articulated full-body exosuit frame with calm, non-violent visual deterrence powered by the Lambda Driver.',
   features:[
-    'The front panels swing apart to give the operator room to enter.',
-    'The raised helmet reveals the position of the wearer’s head above the chest plate.',
-    'The rear illustration explores the outer shell. Its blue energy effects are artistic details.'
+    'Front chest panels swing apart in the bay so the operator can step directly into the frame.',
+    'The single-horn helmet faceplate raises cleanly above the wearer’s face during standby.',
+    'Blue Lambda Driver luminescence signals clear boundaries and extinguishes the moment an approaching party steps back.'
   ]
 }) - 1;
 $('#voidDetails').onclick = () => detailsFor(voidIndex);
@@ -322,7 +323,7 @@ const voidViews = all('.voidGallery button').map((button, index) => {
   const img = button.querySelector('img');
   const [code, title] = button.querySelector('span').textContent.split(' / ');
   button.onclick = () => showLightbox(index, voidViews);
-  return {src: img.src, code, title, group:'VOID', desc:img.alt};
+  return {src: img.src, code, title, group:'eL VOID', desc:img.alt};
 });
 let lightboxItems = aerithArchive;
 let lightboxIndex = 0;
@@ -381,6 +382,7 @@ function preloadAllMedia() {
   const urls = [
     ...aerithArchive.map(i => i.src),
     ...founderPhotos.map(i => i.src),
+    ...voidViews.map(i => i.src),
     ...models.map(source)
   ];
   [...new Set(urls)].forEach(url => {
