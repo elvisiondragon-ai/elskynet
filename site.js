@@ -305,16 +305,6 @@ const founderPhotos = [
     src: 'images/founder.webp?v=6', code: '01', group: 'Founder',
     title: 'Founder & Aerith',
     desc: 'In the workshop—calibrating Aerith’s facial mechanics.'
-  },
-  {
-    src: 'images/founder-cabin.webp', code: '02', group: 'Founder',
-    title: 'In the Cabin',
-    desc: 'Founder profile—reviewing blueprints and field notes between flights.'
-  },
-  {
-    src: 'images/founder-deck.webp', code: '03', group: 'Founder',
-    title: 'On Deck',
-    desc: 'Founder profile portrait overlooking the coast.'
   }
 ];
 
