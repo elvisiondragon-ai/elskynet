@@ -85,7 +85,8 @@ h3{font-size:25px;line-height:1.25;letter-spacing:-.025em;margin-bottom:12px;fon
 #profileLink{margin-top:28px;color:var(--mint)}
 #mission{align-items:center}
 #mission p{margin-top:24px}
-.missionBtn{margin-top:30px}
+.missionBtn{margin-top:30px;box-shadow:0 0 26px #83f5df45}
+.missionBtn:hover{box-shadow:0 0 34px #83f5df75}
 figure img{border-radius:16px}
 figcaption{font-size:10px;color:var(--soft);margin-top:14px}
 .founderMedia{display:flex;flex-direction:column;gap:22px}
@@ -139,8 +140,9 @@ footer{flex-wrap:wrap}footer p{order:3;max-width:none;text-align:left}
 nav{position:absolute;top:100%;inset-inline:0;background:#060a0bf9;display:none;padding:12px 5.5% 28px}
 nav.open{display:grid;gap:0}
 nav a{padding:15px 0;font-size:18px;border-top:1px solid var(--rule)}
-.outline{margin-left:auto;font-size:12px;gap:8px;padding:9px 13px}
-.outline svg{width:16px;height:16px}
+.bar .outline{margin-left:auto;font-size:12px;gap:8px;padding:9px 13px}
+.bar .outline svg{width:16px;height:16px}
+.missionBtn{margin:28px auto 0}
 .brand{font-size:16px;gap:7px}.brand img{width:30px}
 .stage{padding:0 0 24px;min-height:calc(100svh - var(--bar) - 1px);justify-content:end}
 .backdrops{height:clamp(330px,55svh,600px)}
