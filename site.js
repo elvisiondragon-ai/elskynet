@@ -8,11 +8,11 @@ const models = [
     features: ['Designed for warm, affectionate romantic companionship.', 'Choose which shared stories and milestones Aerith remembers.', 'Set quiet hours and pause listening anytime with a physical switch.']
   },
   {
-    name: 'Bastion', group: 'Flexible mobile guardian', code: 'B–02',
-    img: 'images/bastion-solo.webp?v=9',
+    name: 'Vesper', group: 'Flexible mobile guardian', code: 'V–02',
+    img: 'images/vesper-solo.webp?v=10',
     headline: ['Flexible protection', 'wherever you go.'],
-    lead: 'Meet Bastion, a flexible armoured guardian built to accompany you anywhere—from cafés and private flights to every drive.',
-    purpose: 'Unlike the large stationary home guardian Aegis, Bastion is engineered for everyday mobility—staying beside your café table, carrying luggage from aircraft to car, and watching your vehicle wherever you travel.',
+    lead: 'Meet Vesper, a flexible armoured guardian built to accompany you anywhere—from cafés and private flights to every drive.',
+    purpose: 'Unlike the large stationary home guardian Aegis, Vesper is engineered for everyday mobility—staying beside your café table, carrying luggage from aircraft to car, and watching your vehicle wherever you travel.',
     features: ['Flexible, mobile armoured frame built to travel anywhere with you.', 'Accompany daily routines from morning coffee to airport luggage handoff.', 'Watch parked vehicles and personal perimeters, moving clear on cue.']
   },
   {
@@ -140,15 +140,15 @@ const everyday = [
     features:['Wash dishes, clear plates and keep the kitchen clean.', 'Serve meals and beverages smoothly with a clear handoff.', 'Handle daily table and household service whenever asked.']
   },
   {
-    name:'Bastion', code:'B–02', img:'images/vesper.webp', group:'Coffee', label:'Over morning coffee',
-    alt:'Bastion, a flexible armoured guardian, stands quietly beside founder eL over morning coffee at a café.',
-    purpose:'Flexible enough to accompany you anywhere, Bastion stays calmly beside your café table—watching your personal space over morning coffee and ready to escort you when you leave.',
+    name:'Vesper', code:'V–02', img:'images/vesper.webp', group:'Coffee', label:'Over morning coffee',
+    alt:'Vesper, a flexible armoured guardian, stands quietly beside founder eL over morning coffee at a café.',
+    purpose:'Flexible enough to accompany you anywhere, Vesper stays calmly beside your café table—watching your personal space over morning coffee and ready to escort you when you leave.',
     features:['Flexible mobile build that accompanies you seamlessly into cafés.', 'Watch personal belongings while you read or take a call.', 'Transition smoothly into escort mode the moment you stand up.']
   },
   {
-    name:'Bastion', code:'B–02', img:'images/porter.webp', group:'Travel', label:'From aircraft to car',
-    alt:'Founder eL walks beside Bastion carrying two suitcases on an airport apron.',
-    purpose:'Because Bastion travels wherever you go, it steps straight onto the apron after landing—carrying your suitcases to the waiting car while keeping attentive personal escort.',
+    name:'Vesper', code:'V–02', img:'images/vesper-jet.webp?v=10', group:'Travel', label:'From aircraft to car',
+    alt:'Founder eL walks across a night airport apron beside Vesper carrying two suitcases from a private jet.',
+    purpose:'Because Vesper travels wherever you go, it steps straight onto the apron after a night landing—carrying your suitcases to the waiting car while keeping attentive personal escort.',
     features:['Travel alongside you across flights, airport aprons and destinations.', 'Carry suitcases steadily along your route to the waiting car.', 'Pause automatically when a path is blocked and set luggage down on cue.']
   },
   {
@@ -166,13 +166,13 @@ const everyday = [
   {
     name:'Aegis', code:'A–09', group:'Guardians', label:'Large-scale home guardian',
     alt:'Aegis, a towering large-scale armoured home guardian, stands beside founder eL at the front gate.',
-    purpose:'Built on a large, imposing frame dedicated specifically to guarding the house, Aegis holds watch at the main gate—contrasting with Bastion’s go-anywhere mobility.',
+    purpose:'Built on a large, imposing frame dedicated specifically to guarding the house, Aegis holds watch at the main gate—contrasting with Vesper’s go-anywhere mobility.',
     features:['Large-scale armoured frame engineered specifically to guard the home.', 'Hold a dedicated stationary post inside the residence entry zone.', 'Connect visitors via intercom while residents decide when to open the gate.']
   },
   {
-    name:'Bastion', code:'B–02', img:'images/bastion.webp', group:'Guardians', label:'Flexible mobile guardian',
-    alt:'Bastion stands watch in front of a parked car as founder eL approaches.',
-    purpose:'While Aegis guards the home, Bastion is built for flexible mobility—accompanying your car across town, watching your arrival bay and moving clear before departure.',
+    name:'Vesper', code:'V–02', img:'images/vesper-car.webp?v=10', group:'Guardians', label:'Flexible mobile guardian',
+    alt:'Vesper stands watch in front of a parked car as founder eL approaches.',
+    purpose:'While Aegis guards the home, Vesper is built for flexible mobility—accompanying your car across town, watching your arrival bay and moving clear before departure.',
     features:['Flexible, portable guardian designed to go wherever you travel.', 'Watch designated vehicles and arrival perimeters on the road.', 'Move to a safe position automatically before the driver departs.']
   }
 ];
@@ -198,8 +198,8 @@ const voidIndex = models.push({
   ]
 }) - 1;
 $('#voidDetails').onclick = () => detailsFor(voidIndex);
-const bastionBtn = $('#bastionDetails');
-if (bastionBtn) bastionBtn.onclick = () => detailsFor(1);
+const vesperBtn = $('#vesperDetails');
+if (vesperBtn) vesperBtn.onclick = () => detailsFor(1);
 $('#lifeCount').textContent = (models.length - startIndex) + ' scenes';
 
 lifeGroups.forEach(g => {
@@ -319,12 +319,12 @@ const voidViews = all('.voidGallery .voidCard').map((button, index) => {
   button.onclick = () => showLightbox(index, voidViews);
   return {src: img.src, code, title, group:'eL VOID', desc:img.alt};
 });
-const bastionViews = all('.bastionView').map((button, index) => {
+const vesperViews = all('.vesperView').map((button, index) => {
   const img = button.querySelector('img');
   const code = button.querySelector('.code').textContent;
   const title = button.querySelector('strong').textContent;
-  button.onclick = () => showLightbox(index, bastionViews);
-  return {src: img.src, code, title, group:'Bastion', desc:img.alt};
+  button.onclick = () => showLightbox(index, vesperViews);
+  return {src: img.src, code, title, group:'Vesper', desc:img.alt};
 });
 let lightboxItems = aerithArchive;
 let lightboxIndex = 0;
@@ -384,7 +384,7 @@ function preloadAllMedia() {
     ...aerithArchive.map(i => i.src),
     ...founderPhotos.map(i => i.src),
     ...voidViews.map(i => i.src),
-    ...bastionViews.map(i => i.src),
+    ...vesperViews.map(i => i.src),
     ...models.map(source)
   ];
   [...new Set(urls)].forEach(url => {
