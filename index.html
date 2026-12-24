@@ -8,8 +8,8 @@
 <meta name="description" content="Meet EL Skynet’s robotic lineup: eL VOID, romantic & friendship humanoid companions Aerith, Mira and Sol, flexible guardian Bastion, heavy home guardian Aegis, household server Celine, and agricultural unit Terra.">
 <link rel="preload" as="image" href="images/aerith.webp">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css?v=8">
-<script src="site.js?v=8" defer></script>
+<link rel="stylesheet" href="style.css?v=9">
+<script src="site.js?v=9" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>
@@ -47,7 +47,7 @@
 <div class="kicker">01 / Everyday life</div>
 <div class="heading"><h2 id="lifeTitle">Life alongside<br>robots<span>.</span></h2><p>Who carries the bags after a flight, keeps quiet company over morning coffee, or serves the table while everyone’s talking? Every unit in daily life, all in one view.</p></div>
 <div class="lifeTools"><div id="lifeFilters" role="navigation" aria-label="Jump to category">
-<button aria-pressed="true" data-target="All">All</button><button aria-pressed="false" data-target="VOID">eL VOID</button><button aria-pressed="false" data-target="Dining">Dining</button><button aria-pressed="false" data-target="Coffee">Coffee</button><button aria-pressed="false" data-target="Travel">Travel</button><button aria-pressed="false" data-target="Pets">Pets</button><button aria-pressed="false" data-target="Guardians">Guardians</button>
+<button aria-pressed="true" data-target="All">All</button><button aria-pressed="false" data-target="VOID">eL VOID</button><button aria-pressed="false" data-target="Bastion">Bastion</button><button aria-pressed="false" data-target="Dining">Dining</button><button aria-pressed="false" data-target="Coffee">Coffee</button><button aria-pressed="false" data-target="Travel">Travel</button><button aria-pressed="false" data-target="Pets">Pets</button><button aria-pressed="false" data-target="Guardians">Guardians</button>
 </div><small id="lifeCount" role="status">8 scenes</small></div>
 <template id="sceneTemplate">
 <article><button class="sceneButton"><span class="scenePhoto"><img loading="lazy" decoding="async" alt=""><span class="code"></span></span>
@@ -77,6 +77,24 @@
 </div>
 <button type="button" id="voidDetails" class="button outline">Explore eL VOID <svg class="up"><use href="#arrow"/></svg></button>
 </section>
+<section class="lifeGroup" id="life-bastion" data-group="Bastion" aria-labelledby="bastionTitle">
+<div class="lifeGroupHead"><h3 id="bastionTitle">Bastion</h3><span class="kicker">B–02 / Standalone unit · 2 views</span></div>
+<div class="bastionShowcase">
+<div class="bastionCopy">
+<h3>Flexible armour<br>built to travel<span>.</span></h3>
+<p>Bastion’s human-scaled graphite chassis, amber visor and gold star crest are engineered for agile personal protection that follows you anywhere.</p>
+<button type="button" id="bastionDetails" class="button outline">Explore Bastion <svg class="up"><use href="#arrow"/></svg></button>
+</div>
+<button type="button" class="voidCard bastionView">
+  <span class="voidThumb bastionHall"><img loading="lazy" decoding="async" src="images/bastion-solo.webp?v=9" alt="Standalone full-body view of Bastion standing inside a sunlit architectural gallery hall."><span class="code">01</span></span>
+  <span class="voidMeta"><strong>Gallery Stance</strong><span>Full-body human-scaled posture in architectural hall</span></span>
+</button>
+<button type="button" class="voidCard bastionView">
+  <span class="voidThumb bastionStudio"><img loading="lazy" decoding="async" src="images/bastion-studio.webp?v=9" alt="Studio profile of Bastion showing graphite plate armour, gold star chest emblem and glowing amber visor."><span class="code">02</span></span>
+  <span class="voidMeta"><strong>Graphite Chassis</strong><span>Articulated graphite armour, gold crest &amp; amber visor</span></span>
+</button>
+</div>
+</section>
 </div>
 </section>
 <section id="robots" class="wrap block">
@@ -84,7 +102,7 @@
 <div class="heading"><h2>Built around<br>human needs<span>.</span></h2><p>Our three flagship platforms span companionship, personal protection and precision agriculture—engineered so people always stay in control.</p></div>
 <div class="cards">
 <button class="card" data-model="0"><img loading="lazy" src="images/aerith.webp" alt="Aerith romantic humanoid companion"><span class="code">A–01</span><span class="caption"><small>Romantic companion</small>Aerith</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
-<button class="card" data-model="1"><img loading="lazy" src="images/bastion.webp" alt="Bastion flexible personal guardian"><span class="code">B–02</span><span class="caption"><small>Mobile guardian</small>Bastion</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
+<button class="card" data-model="1"><img loading="lazy" src="images/bastion-solo.webp?v=9" alt="Bastion flexible personal guardian"><span class="code">B–02</span><span class="caption"><small>Mobile guardian</small>Bastion</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
 <button class="card" data-model="2"><img loading="lazy" src="images/terra.webp" alt="Terra crop care and pest management unit"><span class="code">T–03</span><span class="caption"><small>Crop &amp; pest care</small>Terra</span><span class="circle"><svg class="up"><use href="#arrow"/></svg></span></button>
 </div>
 </section>

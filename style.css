@@ -63,7 +63,7 @@ h2{font-size:clamp(46px,5vw,84px)}
 .card,.portrait{position:relative;overflow:hidden;border-radius:16px;background:#101617}
 .card{aspect-ratio:4/5;text-align:left}
 .card img,.portrait img{height:100%;object-position:76% 50%;transition:transform .6s}
-.card:nth-child(2) img{object-position:35% 18%}
+.card:nth-child(2) img{object-position:center 42%}
 .card:nth-child(3) img{object-position:77% 50%}
 .card:hover img{transform:scale(1.04)}
 .card:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#02080ad9)}
@@ -325,10 +325,21 @@ nav{gap:11px;font-size:12px}.bar .brand{font-size:15px}.bar .outline{padding:9px
 .voidMeta{display:block;padding:16px 18px 18px}
 .voidMeta strong{display:block;font-size:18px;font-weight:500;letter-spacing:-.025em;color:#f8fbfa;margin-bottom:4px}
 .voidMeta span{display:block;font-size:13px;line-height:1.45;color:var(--soft)}
+.bastionShowcase{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;align-items:stretch}
+.bastionCopy{display:flex;flex-direction:column;justify-content:center;gap:20px;padding-right:10px}
+.bastionCopy h3{font-size:clamp(32px,3.2vw,52px);letter-spacing:-.05em;margin:0;line-height:1.05}
+.bastionCopy h3 span{color:var(--mint)}
+.bastionHall img{object-position:center 45%}
+.bastionStudio{background:radial-gradient(circle at 50% 38%,#1d2c30 0%,#080e10 74%)}
+.bastionStudio img{object-fit:contain;object-position:center center;padding:14px 10px 8px}
 #lightbox{overflow-y:auto}
+@media(max-width:980px){
+.bastionShowcase{grid-template-columns:1fr 1fr}
+.bastionCopy{grid-column:1/-1;padding-right:0;margin-bottom:6px}
+}
 @media(max-width:760px){
 .voidIntro{grid-template-columns:1fr;gap:14px;margin:20px 0 24px}
-.voidGallery{grid-template-columns:1fr;gap:18px;margin-bottom:22px}
+.voidGallery,.bastionShowcase{grid-template-columns:1fr;gap:18px;margin-bottom:22px}
 #lifeFilters{flex-wrap:nowrap;overflow-x:auto;padding:5px;scrollbar-width:thin}
 #lifeFilters button{flex:none}
 #lifeCount{overflow:hidden}

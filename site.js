@@ -9,6 +9,7 @@ const models = [
   },
   {
     name: 'Bastion', group: 'Flexible mobile guardian', code: 'B–02',
+    img: 'images/bastion-solo.webp?v=9',
     headline: ['Flexible protection', 'wherever you go.'],
     lead: 'Meet Bastion, a flexible armoured guardian built to accompany you anywhere—from cafés and private flights to every drive.',
     purpose: 'Unlike the large stationary home guardian Aegis, Bastion is engineered for everyday mobility—staying beside your café table, carrying luggage from aircraft to car, and watching your vehicle wherever you travel.',
@@ -96,7 +97,7 @@ function detailsFor(index) {
   modal.classList.toggle('lifeModal', Boolean(m.alt));
   $('#modelImg').alt = m.alt || m.name + ' robot';
   $('#modelImg').src = source(m);
-  $('#modelImg').style.objectPosition = index === 1 ? '36% 20%' : '75% 35%';
+  $('#modelImg').style.objectPosition = index === 1 ? 'center 25%' : '75% 35%';
   $('#category').textContent = m.code + ' / ' + m.group;
   $('#modelName').textContent = m.name;
   $('#purpose').textContent = m.purpose;
@@ -197,6 +198,8 @@ const voidIndex = models.push({
   ]
 }) - 1;
 $('#voidDetails').onclick = () => detailsFor(voidIndex);
+const bastionBtn = $('#bastionDetails');
+if (bastionBtn) bastionBtn.onclick = () => detailsFor(1);
 $('#lifeCount').textContent = (models.length - startIndex) + ' scenes';
 
 lifeGroups.forEach(g => {
@@ -316,6 +319,13 @@ const voidViews = all('.voidGallery .voidCard').map((button, index) => {
   button.onclick = () => showLightbox(index, voidViews);
   return {src: img.src, code, title, group:'eL VOID', desc:img.alt};
 });
+const bastionViews = all('.bastionView').map((button, index) => {
+  const img = button.querySelector('img');
+  const code = button.querySelector('.code').textContent;
+  const title = button.querySelector('strong').textContent;
+  button.onclick = () => showLightbox(index, bastionViews);
+  return {src: img.src, code, title, group:'Bastion', desc:img.alt};
+});
 let lightboxItems = aerithArchive;
 let lightboxIndex = 0;
 
@@ -374,6 +384,7 @@ function preloadAllMedia() {
     ...aerithArchive.map(i => i.src),
     ...founderPhotos.map(i => i.src),
     ...voidViews.map(i => i.src),
+    ...bastionViews.map(i => i.src),
     ...models.map(source)
   ];
   [...new Set(urls)].forEach(url => {
