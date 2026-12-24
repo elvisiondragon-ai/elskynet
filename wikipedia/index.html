@@ -8,27 +8,28 @@
 <link rel="icon" href="../mark.svg">
 <style>
 *{box-sizing:border-box}
-body{max-width:1140px;margin:auto;padding:0 4% 56px;font:17px/1.65 Arial,sans-serif;color:#202122;background:#fff}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{max-width:1140px;width:100%;margin:auto;padding:0 4% 56px;font:17px/1.65 Arial,sans-serif;color:#202122;background:#fff;overflow-x:hidden;overflow-wrap:break-word}
 header,nav,footer{display:flex;align-items:center;gap:18px;font-size:14px}
-header{padding:22px 0 26px}
+header{padding:22px 0 24px}
 .brand-link{display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none}
 .brand-link:hover{text-decoration:none}
 header strong{font:small-caps 28px Georgia,serif;letter-spacing:1px;color:#000;display:block;line-height:1.1}
 header small{display:block;font:13px Georgia,serif;color:#54595d;margin-top:2px}
-.title-bar{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid #a2a9b1;padding-bottom:6px;margin:0}
-h1{font:normal 34px/1.2 Georgia,serif;margin:0;border:0;padding:0}
+.title-bar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #a2a9b1;padding-bottom:8px;margin:0}
+h1{font:normal 34px/1.2 Georgia,serif;margin:0;border:0;padding:0;min-width:0}
 h2{font:normal 26px/1.3 Georgia,serif;border-bottom:1px solid #a2a9b1;margin:28px 0 12px;padding-bottom:5px}
-.lang-box{position:relative;flex-shrink:0;align-self:center}
+.lang-box{position:relative;flex-shrink:0}
 .lang-dropdown{position:relative}
-.lang-dropdown summary{list-style:none;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;font:bold 13px/1.2 Arial,sans-serif;color:#36c;background:#f8f9fa;border:1px solid #a2a9b1;border-radius:2px;cursor:pointer;user-select:none}
+.lang-dropdown summary{list-style:none;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;font:bold 13px/1.2 Arial,sans-serif;color:#36c;background:#f8f9fa;border:1px solid #a2a9b1;border-radius:2px;cursor:pointer;user-select:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .lang-dropdown summary::-webkit-details-marker{display:none}
 .lang-dropdown summary:hover{background:#eaecf0;border-color:#72777d}
 .lang-dropdown[open] summary{background:#eaf3ff;border-color:#36c}
 .lang-icon{font-weight:normal;font-size:15px;line-height:1}
 .lang-caret{font-size:10px;margin-inline-start:2px}
-.lang-menu{position:absolute;top:calc(100% + 4px);inset-inline-end:0;min-width:220px;background:#fff;border:1px solid #a2a9b1;border-radius:2px;box-shadow:0 4px 14px rgba(0,0,0,.14);padding:6px 0;z-index:50}
-.lang-menu-head{padding:6px 14px 8px;font-size:12px;font-weight:bold;color:#54595d;border-bottom:1px solid #eaecf0;margin-bottom:4px}
-.lang-opt{display:flex;align-items:center;justify-content:space-between;width:100%;padding:8px 14px;font:14px/1.3 Arial,sans-serif;color:#202122;text-decoration:none;background:none;border:0;text-align:start;cursor:pointer}
+.lang-menu{position:absolute;top:calc(100% + 4px);inset-inline-end:0;min-width:230px;max-width:calc(100vw - 24px);background:#fff;border:1px solid #a2a9b1;border-radius:4px;box-shadow:0 6px 20px rgba(0,0,0,.16);padding:6px 0;z-index:100}
+.lang-menu-head{padding:7px 14px 8px;font-size:12px;font-weight:bold;color:#54595d;border-bottom:1px solid #eaecf0;margin-bottom:4px}
+.lang-opt{display:flex;align-items:center;justify-content:space-between;width:100%;padding:9px 14px;font:14px/1.3 Arial,sans-serif;color:#202122;text-decoration:none;background:none;border:0;text-align:start;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .lang-opt:hover{background:#eaecf0;text-decoration:none}
 .lang-opt.active{background:#eaf3ff;color:#36c;font-weight:bold}
 .lang-opt small{font-size:12px;color:#72777d;font-weight:normal}
@@ -49,9 +50,9 @@ html[dir="rtl"] .thumb{float:left;clear:left;margin:10px 26px 16px 0}
 .thumb figcaption{line-height:1.45;padding:0 2px}
 .caption{text-align:center;font-size:13px;color:#54595d;padding-bottom:6px;border-bottom:1px solid #eaecf0}
 dt{font-weight:bold}
-dl{display:grid;grid-template-columns:40% auto;gap:7px 10px;margin:12px 4px}
-dd{margin:0}
-.toc-box{width:fit-content;padding:10px 24px;margin:18px 0}
+dl{display:grid;grid-template-columns:40% minmax(0,1fr);gap:7px 10px;margin:12px 4px}
+dd{margin:0;min-width:0}
+.toc-box{width:fit-content;max-width:100%;padding:10px 22px;margin:18px 0}
 .toc-box summary{cursor:pointer;font-weight:bold}
 ol{margin:6px 0 2px;padding-inline-start:22px}
 .lineup{margin:14px 0 18px;padding-inline-start:22px}
@@ -60,14 +61,32 @@ blockquote{font:italic 21px/1.55 Georgia,serif;border-inline-start:4px solid #a2
 footer{clear:both;margin-top:36px;border-top:1px solid #a2a9b1;padding-top:14px;color:#54595d;justify-content:space-between;flex-wrap:wrap}
 sup{font-size:12px}
 @media(max-width:700px){
-  aside,.thumb{float:none !important;margin:18px auto !important;width:auto;max-width:340px}
-  header{padding:16px 0 18px}
-  header strong{font-size:23px}
-  .title-bar{flex-wrap:wrap;gap:10px}
-  h1{font-size:29px}
-  nav{gap:12px;font-size:13px}
-  body{font-size:16px}
-  blockquote{font-size:18px}
+  body{padding:0 16px 44px;font-size:16px;line-height:1.62}
+  header{padding:14px 0 16px}
+  header svg{width:38px;height:38px}
+  header strong{font-size:22px}
+  header small{font-size:12px}
+  .title-bar{gap:10px;padding-bottom:8px}
+  h1{font-size:25px;line-height:1.22}
+  h2{font-size:22px;margin-top:24px}
+  .lang-box,.lang-dropdown{position:static}
+  .lang-dropdown summary{padding:7px 10px;font-size:12.5px;gap:5px}
+  .lang-menu{left:0;right:0;inset-inline:0;top:calc(100% + 6px);width:100%;min-width:0;max-width:100%}
+  .lang-opt{padding:11px 16px;font-size:15px}
+  nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:14px;font-size:13px;padding:7px 0}
+  nav::-webkit-scrollbar{display:none}
+  nav a,nav b,nav .meta-right{flex-shrink:0}
+  aside,.thumb{float:none !important;margin:16px 0 !important;width:100%;max-width:100%}
+  dl{grid-template-columns:38% minmax(0,1fr);gap:6px 10px}
+  .toc-box{width:100%;padding:10px 16px;margin:16px 0}
+  .lineup{padding-inline-start:18px}
+  blockquote{font-size:18px;margin:20px 0;padding-inline-start:14px}
+  footer{flex-direction:column;align-items:flex-start;gap:10px;font-size:13px}
+}
+@media(max-width:380px){
+  .title-bar{flex-wrap:wrap}
+  .lang-box{width:100%}
+  .lang-dropdown summary{width:100%;justify-content:space-between}
 }
 </style>
 </head>
