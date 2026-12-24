@@ -309,20 +309,26 @@ nav{gap:11px;font-size:12px}.bar .brand{font-size:15px}.bar .outline{padding:9px
 .lightboxCaption{flex-direction:column;align-items:flex-start;padding:16px 18px 20px}
 }
 
-/* VOID — full-height views preserve the operator and the suit in frame. */
-.voidIntro{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin:32px 0}
-.voidIntro h3{font-size:clamp(32px,3.5vw,58px);letter-spacing:-.05em;margin:0;line-height:1.06}
-.voidIntro h3 span,.voidGallery button:hover{color:var(--mint)}
-.voidGallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:26px}
-.voidGallery button{text-align:left}
-.voidGallery img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:16px;outline:1px solid transparent;outline-offset:-1px}
-.voidGallery button:hover img{outline-color:var(--mint)}
-.voidGallery span{display:block;margin-top:12px;font:500 12px/1.5 monospace;text-transform:uppercase;letter-spacing:.08em}
+/* VOID — framed 4:5 cards work consistently across Safari, Chrome and mobile. */
+.voidIntro{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:end;margin:28px 0 34px}
+.voidIntro h3{font-size:clamp(34px,3.6vw,56px);letter-spacing:-.05em;margin:0;line-height:1.05}
+.voidIntro p{max-width:520px}
+.voidIntro h3 span{color:var(--mint)}
+.voidGallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:28px}
+.voidCard{display:flex;flex-direction:column;text-align:left;background:#0f1719;border:1px solid var(--rule);border-radius:16px;overflow:hidden;transition:transform .25s,border-color .25s}
+.voidCard:hover{transform:translateY(-3px);border-color:#83f5df80}
+.voidThumb{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:#060a0b}
+.voidThumb img{width:100%;height:100%;object-fit:cover;object-position:center 14%;transition:transform .5s}
+.voidCard:nth-child(2) .voidThumb img{object-position:center top}
+.voidCard:hover .voidThumb img{transform:scale(1.03)}
+.voidThumb .code{top:14px;left:14px;padding:5px 11px;font-size:10px}
+.voidMeta{display:block;padding:16px 18px 18px}
+.voidMeta strong{display:block;font-size:18px;font-weight:500;letter-spacing:-.025em;color:#f8fbfa;margin-bottom:4px}
+.voidMeta span{display:block;font-size:13px;line-height:1.45;color:var(--soft)}
 #lightbox{overflow-y:auto}
 @media(max-width:760px){
-.voidIntro{grid-template-columns:1fr;gap:14px;margin:22px 0}
-.voidGallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:5px;margin:0 -5px 18px}
-.voidGallery button{flex:0 0 min(82%,340px);scroll-snap-align:center}
+.voidIntro{grid-template-columns:1fr;gap:14px;margin:20px 0 24px}
+.voidGallery{grid-template-columns:1fr;gap:18px;margin-bottom:22px}
 #lifeFilters{flex-wrap:nowrap;overflow-x:auto;padding:5px;scrollbar-width:thin}
 #lifeFilters button{flex:none}
 #lifeCount{overflow:hidden}

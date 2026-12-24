@@ -187,7 +187,7 @@ const startIndex = models.length;
 models.push(...everyday);
 const voidIndex = models.push({
   name:'eL VOID', code:'V–13', group:'Founder DNA · Lambda Driver',
-  img:'images/el-void.webp',
+  img:'images/el-void.webp?v=8',
   alt:'eL VOID with matte-black armour, a single forward horn and active blue Lambda Driver luminescence.',
   purpose:'eL VOID is the direct reflection of founder eL Reyzandra in robotic form—engineered to mirror eL’s own temperament and DNA: calm composure under pressure, active Lambda Driver deterrence, and the restraint to step back once a threat subsides.',
   features:[
@@ -309,9 +309,10 @@ const founderPhotos = [
 ];
 
 const lightbox = $('#lightbox');
-const voidViews = all('.voidGallery button').map((button, index) => {
+const voidViews = all('.voidGallery .voidCard').map((button, index) => {
   const img = button.querySelector('img');
-  const [code, title] = button.querySelector('span').textContent.split(' / ');
+  const code = button.querySelector('.code').textContent;
+  const title = button.querySelector('strong').textContent;
   button.onclick = () => showLightbox(index, voidViews);
   return {src: img.src, code, title, group:'eL VOID', desc:img.alt};
 });
